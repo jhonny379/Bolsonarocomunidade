@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Acorda Brasil</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brazil: { green: '#009c3b', yellow: '#ffdf00', blue: '#002776', white: '#ffffff' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Roboto', sans-serif; background-color: #f3faf3; color: #333; -webkit-tap-highlight-color: transparent; user-select: none; overflow: hidden; height: 100vh; width: 100vw; }
+    .app-container { max-width: none; margin: 0; height: 100%; background: #f0f2f5; display: flex; flex-direction: column; position: relative; box-shadow: none; }
+    *::-webkit-scrollbar { display: none; }
+    * { -ms-overflow-style: none; scrollbar-width: none; }
+    .scrollable-content { overflow-y: auto; -webkit-overflow-scrolling: touch; }
+    .floating-input { transition: all 0.2s; border-bottom: none; background: transparent; }
+    .floating-input:focus ~ label, .floating-input:not(:placeholder-shown) ~ label { transform: translateY(-1.25rem) scale(0.85); color: #009c3b; font-weight: 600; }
+    .community-bg { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,156,59,0.08), rgba(0,39,118,0.08)); opacity: 1; z-index: 0; pointer-events: none; }
+  </style>
+</head>
+<body>
+  <div class="app-container" id="app"></div>
+  <script defer src="./app.js"></script>
+</body>
+</html>
